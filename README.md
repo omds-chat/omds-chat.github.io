@@ -22,14 +22,14 @@ omds-chat 组织的 Pages 入口仓库。仓库内容全部是静态文件,由 G
 `chat/index.html` 是纯静态跳转页,当前跳转目标为可用的预发行版本快照:
 
 ```text
-https://omds-chat.github.io/DeepSeek-Chat-Enhanced/dsc-1.0.0-alpha.1/
+https://omds-chat.github.io/DeepSeek-Chat-Enhanced/dsc-1.0.0-alpha.2/
 ```
 
 主站根路径在首个正式发行前只发布信任材料(`index.json` 与 `certs/`),不提供聊天页面,`latest/` 也不存在,因此入口指向最近一次发布的版本快照。正式发行发布后,可把目标切回主站根路径。
 
 跳转只有一条路径:
 
-- `<meta http-equiv="refresh" content="0;url=https://omds-chat.github.io/DeepSeek-Chat-Enhanced/dsc-1.0.0-alpha.1/">`:浏览器解析到页面即刻跳转,无需等待,也不依赖脚本。
+- `<meta http-equiv="refresh" content="0;url=https://omds-chat.github.io/DeepSeek-Chat-Enhanced/dsc-1.0.0-alpha.2/">`:浏览器解析到页面即刻跳转,无需等待,也不依赖脚本。
 
 页面正文只保留失败提示与指向同一目标的手动链接(`target="_self"`),中英各一行,仅在自动跳转未生效或目标地址不可达时使用。页面声明 `lang="zh-CN"` 与 `charset=utf-8`,包含 `viewport` 与 `title`,不含 `<script>`、不含内联样式与任何外部资源,也不做可达性探测。
 
